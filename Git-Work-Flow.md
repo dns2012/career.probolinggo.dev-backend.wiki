@@ -1,14 +1,14 @@
 ## How we will contribute ?
 
 1. Make sure you already clone this repository
-2. Choose you task [https://quire.io/w/Probolinggo-Career-Project](https://quire.io/w/Probolinggo-Career-Project), move it into `Work In Progress` and don't forget to assign yourself
+2. Choose you task [https://trello.com/b/BOd0DA9r/career](https://trello.com/b/BOd0DA9r/career), move it into `In Progress` and don't forget to assign yourself
 3. Create new branch to complete those task, the branch have a rule, check it out below
 * Branch name must representation of the task
 * Branch has 2 prefix `feature` and `fix`, use `feature` when you develop new feature and `fix` for fixing bug or feature improvement
 * Branch name format `prefix/branch-name-similiar-to-the-task`
 
 **Example :**
-Today, i'll work in [https://quire.io/w/Probolinggo-Career-Project/54/FRONTEND_-_Create...?board=PBL_Career_FE&filter=all](https://quire.io/w/Probolinggo-Career-Project/54/FRONTEND_-_Create...?board=PBL_Career_FE&filter=all), so i have to make new branch tom complete this task. It's new feature, so my branch will be like `feature/create-about-us-page`, so easy like that
+Today, i'll work in [https://trello.com/c/nfKt93Fn/13-frontend-create-about-us-page](https://trello.com/c/nfKt93Fn/13-frontend-create-about-us-page), so i have to make new branch tom complete this task. It's new feature, so my branch will be like `feature/create-about-us-page`, so easy like that
 
 4. After your branch created, start to write the code
 5. When you complete the task, commit your work and make pull request based on your branch
@@ -18,7 +18,7 @@ Today, i'll work in [https://quire.io/w/Probolinggo-Career-Project/54/FRONTEND_-
 * Third line, add more descriptive sentences about you PR
 
 **Example :** 
-> Related task [https://quire.io/w/Probolinggo-Career-Project/54/FRONTEND_-_Create...?board=PBL_Career_FE&filter=all](https://quire.io/w/Probolinggo-Career-Project/54/FRONTEND_-_Create...?board=PBL_Career_FE&filter=all)
+> Related task [https://trello.com/c/nfKt93Fn/13-frontend-create-about-us-page](https://trello.com/c/nfKt93Fn/13-frontend-create-about-us-page)
 
 > Create new about us page
 
